@@ -1,0 +1,27 @@
+{
+  "name": "light-night",
+  "displayName": "Light Night",
+  "description": "A very simple dark theme.",
+  "icon": "icon.png",
+  "version": "0.0.2",
+  "publisher": "guil2k7",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guil2k7/vscode-light-night"
+  },
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Light Night Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Light Night Theme-color-theme.json"
+      }
+    ]
+  }
+}
